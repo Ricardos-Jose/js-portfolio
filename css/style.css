@@ -1,0 +1,52 @@
+body,
+dl,
+dt,
+dd {
+  margin: 0;
+}
+ul,
+dl,
+dt {
+  list-style: none;
+}
+li {
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+  color: #222;
+}
+.flex {
+  display: flex;
+  gap: 20px;
+}
+
+section.js {
+  display: none;
+}
+
+section.js.ativo {
+  display: block;
+}
+header {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+nav {
+  padding: 20px;
+  align-items: center;
+}
+
+.mais p.null {
+  display: none;
+}
+
+.mais p.null.ativo {
+  display: block;
+}
+
+span.product-vant {
+  display: block;
+  padding: 20px;
+}
